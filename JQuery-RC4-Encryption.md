@@ -1,7 +1,7 @@
 Sample functions used to encrypt/decrypt 
 [Demo](http://0061276.netsolhost.com/tony/rc4doc.html)
 
-`
+``
 
 function encrypt(){  
 
@@ -22,7 +22,7 @@ function encrypt(){
  	);  
  }  
 
-`
+``
 ## Code to encrypt values in textarea
 $(document).ready(function(){
 	$('.testrc4').rc4({"key":"Testing"});
