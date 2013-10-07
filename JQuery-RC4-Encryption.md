@@ -2,7 +2,7 @@ Sample functions used to encrypt/decrypt
 [Demo](http://0061276.netsolhost.com/tony/rc4doc.html)
 
 
-function encrypt(){  
+    function encrypt(){  
 
  	$('#cipher').val(  
 
@@ -10,16 +10,16 @@ function encrypt(){
 
  	);  
 
- }  
+    }  
 
- function decrypt(){  
+    function decrypt(){  
 
  	$('#text').val(  
 
  		$.rc4DecryptStr(	$('#cipher').val(),	$('#key').val()	)  
 
  	);  
- }  
+    }  
 
 
 ## Code to encrypt values in textarea
