@@ -1,16 +1,18 @@
 Sample functions used to encrypt/decrypt 
 
-`function encrypt(){  
+```javascript
+function encrypt(){  
        $('#cipher').val(  
  		$.rc4EncryptStr(	$('#text').val(),	$('#key').val()	)  
        );  
-} `
+} 
 
-`function decrypt(){  
+function decrypt(){  
        $('#text').val(  
  		$.rc4DecryptStr(	$('#cipher').val(),	$('#key').val()	)  
        );  
-}  `
+}
+```
 
 
 ## Code to encrypt values in textarea
