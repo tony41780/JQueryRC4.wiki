@@ -16,13 +16,17 @@ function decrypt(){
 
 
 ## Code to encrypt values in textarea
-`    $(document).ready(function(){
+```javascript
+$(document).ready(function(){
        $('.testrc4').rc4({"key":"Testing"});
        $('.testrc4de').rc4({"key":"Testing","method":"decrypt"});
-});`
+});
+```
 
 ##Code to encrypt text contained within DIV 
-`$(document).ready(function(){
+```javascript
+$(document).ready(function(){
        $('.testrc4').rc4({"key":"Testing"});
        $('.testrc4de').rc4({"key":"Testing","method":"decrypt"}); //look familiar?
-});`
+});
+```
