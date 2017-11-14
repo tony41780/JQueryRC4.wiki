@@ -1,5 +1,5 @@
 Sample functions used to encrypt/decrypt 
-[Demo](http://0061276.netsolhost.com/tony/rc4doc.html)
+Demo:
 
 
     function encrypt(){  
